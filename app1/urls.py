@@ -2,6 +2,5 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path('perfil/', views.perfil, name='perfil'),
-    path('perfil/<str:nome>/', views.perfil, name='perfil_nomeado')
+    path('download/<str:nome>.<str:ext>/', views.download, name='download')
 ]
